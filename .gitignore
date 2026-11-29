@@ -1,0 +1,19 @@
+# Python cache and transient artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+
+# Local environment/test outputs
+.venv/
+venv/
+.env
+
+# Generated data may be kept if intentionally part of the project, but do not commit local temp outputs
+# If you want to keep generated artifacts, remove the patterns below.
+# data/*.csv
+# reports/*.md

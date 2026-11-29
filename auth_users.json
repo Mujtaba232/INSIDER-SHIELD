@@ -1,0 +1,14 @@
+{
+    "admin1": {
+        "password_hash": "pbkdf2_sha256$310000$e7d2a6b7dc1bee0c270d85c5e3605901$9c95e4db83e58ccc30b953a2bb9840b175705bbb0aae640d8c4945ab54dbada5",
+        "role": "Admin"
+    },
+    "user1": {
+        "password_hash": "pbkdf2_sha256$310000$48fe28b316c5e60a1898eca9b6e9ad50$7f00ceff20045fbc92e9013757c7c0831a4e369d3e20df3f0588065db359182c",
+        "role": "Security Analyst"
+    },
+    "ritwik": {
+        "password_hash": "pbkdf2_sha256$310000$ada6cb7788591dbda8ca2aef3145c1a4$dd2adf87eda06678e3c3466a054c5f42d19a66d3d74c7a72bfbbdf67eadeae20",
+        "role": "Admin"
+    }
+}
